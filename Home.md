@@ -2,7 +2,9 @@
 
 Xen 是 Windows 上的 C++20 实时视觉工作台，将画面采集、ONNX 推理、控制设置、数据审核和模型训练集中在原生界面中。
 
-本 Wiki 提供任务入口；完整参数与命令以仓库 `main` 中的[公开指南](https://github.com/hpsazz1/Xen/blob/main/assets/guide/development.md)为准。页面描述功能与操作，不表示某个候选包已经正式发布或完成设备验收。
+本 Wiki 提供任务入口；完整参数与命令以仓库 `main` 中的[公开指南](https://github.com/hpsazz1/Xen/blob/main/assets/guide/development.md)为准。版本与验收范围以对应发布说明为准。
+
+**当前正式版本：[2026.09.29](https://github.com/hpsazz1/Xen/releases/tag/v2026.09.29)**。用户已完成压枪、急停＋扳机及实战测试并接受整体效果；[仓库首页](https://github.com/hpsazz1/Xen#实测精选)提供三段原速精选 GIF 与 MP4。正式采用保留已验证程序和现役模型，训练在主机、辅机仅采集。
 
 ## 从这里开始
 

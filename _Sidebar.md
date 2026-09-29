@@ -1,6 +1,7 @@
 ## Xen Wiki
 
 - [首页](Home)
+- [2026.09.29 正式发布与实测精选](https://github.com/hpsazz1/Xen/releases/tag/v2026.09.29)
 - [快速开始](Getting-Started)
 - [配置说明](Configuration)
 - [数据与训练](Data-and-Training)

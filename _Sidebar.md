@@ -7,6 +7,8 @@
 - [开发说明](Development)
 - [常见问题](FAQ)
 
+- [开发与发布看板](https://github.com/users/hpsazz1/projects/1)
+
 ## 完整指南
 
 - [采集与训练](https://github.com/hpsazz1/Xen/blob/main/assets/guide/training.md)
